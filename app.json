@@ -1,0 +1,22 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/vision/vision",
+    "pages/image/image",
+    "pages/tools/tools"
+  ],
+  "window": {
+    "navigationBarTitleText": "AI助手（自用）",
+    "navigationBarBackgroundColor": "#ededed",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#ededed"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents",
+  "permission": {
+    "scope.record": {
+      "desc": "语音输入转文字"
+    }
+  }
+}
